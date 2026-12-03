@@ -7,6 +7,7 @@
 - **Language:** Python 3.13
 - **GUI:** Tkinter (desktop)
 - **Database:** SQLite
+- **Repository:** https://github.com/timomugishan8-ai/UCU-Campus-Pharmacy-Management-System
 
 > Status: Core application features are implemented. The Tkinter application can be launched with `python main.py`. Final integration testing and manual GUI walkthrough are still recommended.
 
@@ -289,6 +290,14 @@ Remaining work:
 - Any fixes discovered during integration.
 
 ## 13. GitHub repository and contribution workflow
+
+**Repository:** https://github.com/timomugishan8-ai/UCU-Campus-Pharmacy-Management-System
+
+Clone it with:
+
+```powershell
+git clone https://github.com/timomugishan8-ai/UCU-Campus-Pharmacy-Management-System.git
+```
 
 - Work on a dedicated feature branch per member.
 - Pull the latest `main` before starting work.
